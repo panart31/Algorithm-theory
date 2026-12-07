@@ -87,6 +87,11 @@ def test_garden():
     assert garden.both == garden.garden_set & garden.meadow_set
     assert garden.only_garden == garden.garden_set - garden.meadow_set
     assert garden.only_meadow == garden.meadow_set - garden.garden_set
+    # третья категория: те же операции
+    assert garden.proud_set == set(garden.proud)
+    assert garden.only_proud == garden.proud_set - garden.garden_set - garden.meadow_set
+    assert garden.proud_and_meadow == garden.proud_set & garden.meadow_set
+    assert garden.common_all == garden.garden_set & garden.meadow_set & garden.proud_set
 
 
 def test_shopping():
