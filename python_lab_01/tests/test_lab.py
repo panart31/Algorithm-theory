@@ -61,6 +61,10 @@ def test_zoo():
     assert 'elephant' not in zoo.zoo_after_elephant
     assert zoo.lion_cage == 1
     assert zoo.lark_cage == 7
+    # тигр вставлен в середину списка и получил четвёртую клетку
+    assert zoo.zoo_after_middle[zoo.new_index] == 'tiger'
+    assert zoo.new_index == 3
+    assert zoo.new_cage == 4
 
 
 def test_songs():

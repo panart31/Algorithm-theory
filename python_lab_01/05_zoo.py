@@ -24,6 +24,15 @@ zoo_after_elephant = zoo[:]
 lion_cage = zoo.index('lion') + 1
 lark_cage = zoo.index('lark') + 1
 
+# Новое животное ставлю ровно в середину списка.
+new_animal = 'tiger'
+middle = len(zoo) // 2
+zoo.insert(middle, new_animal)
+zoo_after_middle = zoo[:]
+# Индекс нового животного (с нуля) и номер его клетки (с единицы).
+new_index = zoo.index(new_animal)
+new_cage = new_index + 1
+
 
 def main():
     # Печатаю три состояния списка, а затем номера клеток.
@@ -32,6 +41,9 @@ def main():
     print(zoo_after_elephant)
     print(lion_cage)
     print(lark_cage)
+    print(zoo_after_middle)
+    print(new_index)
+    print(new_cage)
 
 
 if __name__ == '__main__':
