@@ -14,12 +14,15 @@ second_movie = my_favorite_movies[12:25]
 second_from_end = my_favorite_movies[35:40]
 
 
+# Объединяю найденные названия в один список.
+movies = [first_movie, last_movie, second_movie, second_from_end]
+# Разворачиваю список, чтобы вывести его в обратном порядке.
+movies.reverse()
+
+
 def main():
-    # Печатаю по одному названию на строку, как требует задание.
-    print(first_movie)
-    print(last_movie)
-    print(second_movie)
-    print(second_from_end)
+    # Печатаю список в обратном порядке.
+    print(movies)
 
 
 if __name__ == '__main__':

@@ -45,6 +45,8 @@ def test_movies():
     assert movies.last_movie == 'Назад в будущее'
     assert movies.second_movie == 'Пятый элемент'
     assert movies.second_from_end == 'Чужие'
+    # список объединён и перевёрнут
+    assert movies.movies == ['Чужие', 'Пятый элемент', 'Назад в будущее', 'Терминатор']
 
 
 def test_family():
