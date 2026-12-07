@@ -14,6 +14,8 @@ second_movie = my_favorite_movies[12:25]
 second_from_end = my_favorite_movies[35:40]
 
 
+# НОВОЕ ТРЕБОВАНИЕ: объединить названия в один список и вывести его
+# в обратном порядке.
 # Объединяю найденные названия в один список.
 movies = [first_movie, last_movie, second_movie, second_from_end]
 # Разворачиваю список, чтобы вывести его в обратном порядке.

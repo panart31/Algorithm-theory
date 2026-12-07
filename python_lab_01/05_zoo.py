@@ -24,6 +24,8 @@ zoo_after_elephant = zoo[:]
 lion_cage = zoo.index('lion') + 1
 lark_cage = zoo.index('lark') + 1
 
+# НОВОЕ ТРЕБОВАНИЕ: добавить новое животное в середину списка
+# и вывести его индекс.
 # Новое животное ставлю ровно в середину списка.
 new_animal = 'tiger'
 middle = len(zoo) // 2
