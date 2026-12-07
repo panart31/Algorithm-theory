@@ -54,6 +54,8 @@ def main():
     print(only_garden)
     print(only_meadow)
     print(all_three)
+    # все гордые цветы отдельным списком
+    print('все гордые цветы:', sorted(proud_set))
     print('только в третьей категории:', only_proud)
     print('в третьей и на лугу:', proud_and_meadow)
     print('в саду и третьей, но не на лугу:', proud_and_garden)
