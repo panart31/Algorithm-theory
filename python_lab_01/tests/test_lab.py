@@ -29,6 +29,11 @@ def test_circle():
     assert circle.area == 5541.7693
     assert circle.point_1_in is True
     assert circle.point_2_in is False
+    # новые точки проверяются и на трапеции, и на круге
+    assert circle.inside_trapezoid(*circle.point_3) is True
+    assert circle.inside_circle(*circle.point_3) is True
+    assert circle.inside_trapezoid(*circle.point_4) is False
+    assert circle.inside_circle(*circle.point_4) is True
 
 
 def test_operations():
